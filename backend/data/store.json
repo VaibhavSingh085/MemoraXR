@@ -113,7 +113,7 @@
         "Graphs",
         "Dynamic Programming"
       ],
-      "forkCount": 28,
+      "forkCount": 30,
       "roomWidth": 18,
       "roomDepth": 12,
       "roomHeight": 3.2,
@@ -122,7 +122,7 @@
       "ceilColor": "#FAFAFA",
       "trimColor": "#52525B",
       "createdAt": "2026-09-04T09:00:00.000Z",
-      "updatedAt": "2026-12-10T23:27:18.896Z",
+      "updatedAt": "2026-12-12T17:05:08.383Z",
       "conceptCount": 2
     },
     {
@@ -142,6 +142,92 @@
       "conceptCount": 1,
       "createdAt": "2026-12-10T22:43:24.640Z",
       "updatedAt": "2026-12-10T22:43:24.640Z"
+    },
+    {
+      "id": "bundle_1797005069883_g539",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "name": "CNN Architecture",
+      "description": "",
+      "goal": "Master this for DL Lab Exam",
+      "targetLevel": "intermediate",
+      "visibility": "private",
+      "shareToken": "faf0b20f71",
+      "enable3D": true,
+      "tags": [],
+      "forkCount": 0,
+      "theme": "cyber_vault",
+      "conceptCount": 0,
+      "createdAt": "2026-12-11T16:04:29.883Z",
+      "updatedAt": "2026-12-11T16:04:29.883Z"
+    },
+    {
+      "id": "bundle_1797095587253_9jv8",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "name": "DES Encryption Algorithm",
+      "description": "- Initial permutation.\n- Expansion P-box.\n- XOR with round key.\n- S-box substitution.\n- P-box permutation.\n- Sixteen Feistel rounds",
+      "goal": "",
+      "targetLevel": "intermediate",
+      "visibility": "global",
+      "shareToken": "c88ced1834",
+      "enable3D": true,
+      "tags": [],
+      "forkCount": 0,
+      "theme": "modern_gallery",
+      "conceptCount": 0,
+      "createdAt": "2026-12-12T17:13:07.253Z",
+      "updatedAt": "2026-12-12T17:13:07.253Z"
+    },
+    {
+      "id": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "name": "R-CNN, Fast R-CNN & Faster R-CNN",
+      "description": "Two-stage CNN object detectors (Object Detection Part-III): Sliding Window bottleneck, R-CNN (Selective Search + AlexNet + SVMs + BBox Reg + NMS), Fast R-CNN (Shared Conv5 Feature Map + 7x7 RoI Pooling + Multi-Task Loss), and Faster R-CNN (Region Proposal Network + Anchors + 0.2s real-time detection).",
+      "goal": "Master the full progression from R-CNN (49s) to Fast R-CNN (2.3s) to Faster R-CNN (0.2s), including RoI Pooling, RPN anchors, and multi-task training.",
+      "targetLevel": "intermediate",
+      "visibility": "global",
+      "shareToken": "670a6b41b8",
+      "enable3D": true,
+      "tags": [
+        "Computer Vision",
+        "Object Detection",
+        "R-CNN",
+        "Fast R-CNN",
+        "Faster R-CNN",
+        "Deep Learning"
+      ],
+      "forkCount": 0,
+      "theme": "modern_gallery",
+      "conceptCount": 8,
+      "createdAt": "2026-12-12T17:30:59.099Z",
+      "updatedAt": "2026-12-12T17:30:59.122Z",
+      "floorColor": "#2D333E",
+      "wallColor": "#EAE5DC",
+      "ceilColor": "#F5F2EB",
+      "trimColor": "#2C4A6E",
+      "roomWidth": 20,
+      "roomDepth": 14,
+      "roomHeight": 3.6
+    },
+    {
+      "id": "bundle_1797097999345_ge40",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "name": "New",
+      "description": "",
+      "goal": "",
+      "targetLevel": "intermediate",
+      "visibility": "private",
+      "shareToken": "6d73e189ac",
+      "enable3D": true,
+      "tags": [],
+      "forkCount": 0,
+      "theme": "modern_gallery",
+      "conceptCount": 1,
+      "createdAt": "2026-12-12T17:53:19.345Z",
+      "updatedAt": "2026-12-12T17:53:19.345Z"
     }
   ],
   "concepts": [
@@ -177,14 +263,14 @@
         "Nuclear Fusion"
       ],
       "sm2": {
-        "repetitions": 10,
-        "easeFactor": 2.56,
-        "interval": 5699,
-        "lastReviewed": "2026-12-10T23:27:17.425Z",
-        "nextReviewDate": "2042-07-18T23:27:17.425Z"
+        "repetitions": 14,
+        "easeFactor": 2.76,
+        "interval": 284907,
+        "lastReviewed": "2026-12-12T17:05:07.202Z",
+        "nextReviewDate": "2806-12-30T17:05:07.201Z"
       },
       "createdAt": "2026-09-01T10:15:00.000Z",
-      "updatedAt": "2026-12-10T23:27:17.425Z"
+      "updatedAt": "2026-12-12T17:05:07.202Z"
     },
     {
       "id": "concept_astro_002",
@@ -781,6 +867,375 @@
       },
       "createdAt": "2026-12-10T22:43:24.649Z",
       "updatedAt": "2026-12-10T22:43:24.649Z"
+    },
+    {
+      "id": "concept_1797096659968",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "Sliding Window & Selective Search (~2k Proposals)",
+      "mnemonic": "Don't scan every window in the mansion — let Selective Search hand you 2,000 golden frames.",
+      "location": "1",
+      "modelUrl": "assets/models/uploads/1797097155077_rcnn_locus1_selective_search_lens.glb",
+      "modelScale": {
+        "x": 0.92,
+        "y": 0.92,
+        "z": 0.92
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "position": {
+        "x": -6.5,
+        "y": 0.78,
+        "z": 3
+      },
+      "description": "Sliding-window CNN classification tests far too many positions and scales. R-CNN solves this by running Selective Search to propose ~2,000 candidate regions.",
+      "notes": "Problem: Many positions/scales + heavy CNN classifier. Solution: Selective Search generates ~2,000 region proposals (CPU ~2s).",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Sliding Window",
+        "Selective Search",
+        "Region Proposals"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:30:59.968Z"
+      },
+      "createdAt": "2026-12-12T17:30:59.968Z",
+      "updatedAt": "2026-12-12T17:39:15.148Z"
+    },
+    {
+      "id": "concept_1797096659976",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "R-CNN: Warped 224×224 Regions & AlexNet",
+      "mnemonic": "Stretch every region into a 224×224 square cake and feed each slice separately through AlexNet's 5 conv stacks.",
+      "location": "2",
+      "modelUrl": "assets/models/uploads/1797097155204_rcnn_locus2_alexnet_disk_silo.glb",
+      "modelScale": {
+        "x": 0.92,
+        "y": 0.92,
+        "z": 0.92
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "position": {
+        "x": -6.5,
+        "y": 0.78,
+        "z": -0.5
+      },
+      "description": "Each of ~2,000 proposed regions is cropped and warped to 224×224×3, then passed independently through AlexNet (conv1–conv5 + FCN 4096→4096) to extract pool5/FC features.",
+      "notes": "Input: 224×224×3 -> conv1 55×55×96 -> conv2 27×27×256 -> conv3-5 13×13 -> FCN 4096 -> 4096. Caching pool5 features on PASCAL takes ~200GB disk!",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "R-CNN",
+        "AlexNet",
+        "Feature Extraction"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:30:59.977Z"
+      },
+      "createdAt": "2026-12-12T17:30:59.977Z",
+      "updatedAt": "2026-12-12T17:39:15.247Z"
+    },
+    {
+      "id": "concept_1797096659993",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "R-CNN Head: Binary SVMs, BBox Reg & NMS",
+      "mnemonic": "Class SVMs vote, linear regressors nudge the frame, and NMS sweeps away duplicate boxes.",
+      "location": "3",
+      "modelUrl": "assets/models/uploads/1797097155305_rcnn_locus3_svm_hyperplane_nms.glb",
+      "modelScale": {
+        "x": 0.95,
+        "y": 0.95,
+        "z": 0.95
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "position": {
+        "x": -6.5,
+        "y": 0.78,
+        "z": -4
+      },
+      "description": "R-CNN trains one binary SVM per class on cached features, refines coordinates with class-specific linear Bounding Box Regressors, and prunes overlaps via Non-Maximum Suppression (NMS).",
+      "notes": "5-step training: 1) ImageNet pretrain, 2) 21-class fine-tune (4096×21), 3) Save ~200GB pool5 features, 4) Binary SVMs, 5) Linear BBox Reg. Bottleneck: post-hoc & ~47-49s/image.",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "R-CNN",
+        "SVM",
+        "Bounding Box Regression",
+        "NMS"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:30:59.993Z"
+      },
+      "createdAt": "2026-12-12T17:30:59.993Z",
+      "updatedAt": "2026-12-12T17:39:15.337Z"
+    },
+    {
+      "id": "concept_1797096659998",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "Fast R-CNN: Single Shared ConvNet Pass",
+      "mnemonic": "Shine the whole image through the crystal ConvNet prism ONCE instead of 2,000 separate passes.",
+      "location": "4",
+      "modelUrl": "assets/models/uploads/1797097155377_rcnn_locus4_fast_shared_prism.glb",
+      "modelScale": {
+        "x": 0.95,
+        "y": 0.95,
+        "z": 0.95
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "position": {
+        "x": -2.2,
+        "y": 0.78,
+        "z": -4.2
+      },
+      "description": "Fast R-CNN forwards the entire input image through the backbone CNN (e.g., VGG) once to produce a shared conv5 feature map, eliminating 2,000 redundant forward passes.",
+      "notes": "Example from slides: 1000×600 input image -> Backbone VGG -> 60×40×512 shared feature map. No 200GB feature disk cache needed!",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Fast R-CNN",
+        "Shared Feature Map",
+        "VGG"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:30:59.998Z"
+      },
+      "createdAt": "2026-12-12T17:30:59.998Z",
+      "updatedAt": "2026-12-12T17:39:15.406Z"
+    },
+    {
+      "id": "concept_1797096660006",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "RoI Pooling Layer (7×7 Max-Pool Grid)",
+      "mnemonic": "Project any box onto the 7×7 waffle iron so every proposal comes out the exact 512×7×7 size.",
+      "location": "5",
+      "modelUrl": "assets/models/uploads/1797097155479_rcnn_locus5_roi_waffle_grid.glb",
+      "modelScale": {
+        "x": 0.95,
+        "y": 0.95,
+        "z": 0.95
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "position": {
+        "x": 2.2,
+        "y": 0.78,
+        "z": -4.2
+      },
+      "description": "A 1-level Spatial Pyramid Pooling (SPP) layer that projects each variable-size proposal (h×w) onto the conv5 map, splits it into a 7×7 grid of h/H × w/W cells, and max-pools each cell per channel.",
+      "notes": "Outputs fixed N × 7 × 7 × 512 features (compatible with FC 4096 layers). Gradients flow backward through RoI max-pooling for end-to-end training.",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Fast R-CNN",
+        "RoI Pooling",
+        "SPP"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.006Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.006Z",
+      "updatedAt": "2026-12-12T17:39:15.514Z"
+    },
+    {
+      "id": "concept_1797096660020",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "Fast R-CNN Multi-Task Head (Log + Smooth L1)",
+      "mnemonic": "Two twin branches out of one FC trunk: Softmax names the object while Smooth L1 tunes the box.",
+      "location": "6",
+      "modelUrl": "assets/models/uploads/1797097155557_rcnn_locus6_multitask_ytree.glb",
+      "modelScale": {
+        "x": 0.95,
+        "y": 0.95,
+        "z": 0.95
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "position": {
+        "x": 6.5,
+        "y": 0.78,
+        "z": -4
+      },
+      "description": "Replaces post-hoc SVMs and separate regressors with two sibling FC branches trained jointly via a unified Multi-Task Loss (Log loss + Smooth L1 loss).",
+      "notes": "Branches: Softmax Classifier (N × C) + Category-specific BBox Regressor (N × C × 4). Test time drops to 2.3s/image (still limited by ~2s CPU Selective Search).",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Fast R-CNN",
+        "Multi-Task Loss",
+        "Smooth L1",
+        "Softmax"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.020Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.020Z",
+      "updatedAt": "2026-12-12T17:39:15.590Z"
+    },
+    {
+      "id": "concept_1797096660026",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "Faster R-CNN: Region Proposal Network (RPN)",
+      "mnemonic": "Fire the slow CPU Selective Search clerk — let an in-CNN RPN cast multi-shape anchors in 10 ms!",
+      "location": "7",
+      "modelUrl": "assets/models/uploads/1797097155637_rcnn_locus7_faster_rpn_radar.glb",
+      "modelScale": {
+        "x": 0.95,
+        "y": 0.95,
+        "z": 0.95
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "position": {
+        "x": 6.5,
+        "y": 0.78,
+        "z": -0.5
+      },
+      "description": "Faster R-CNN inserts a convolutional Region Proposal Network (RPN) sharing conv layers (ZFNet: 5 layers/256-d; VGG-16: 13 layers/512-d) to predict objectness scores (cls) and 4-D box offsets (reg).",
+      "notes": "RPN reduces proposal time from ~2s to 10 ms! cls branch = 2 outputs (object vs background); reg branch = 4-D box adjustments per anchor.",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Faster R-CNN",
+        "RPN",
+        "Anchors",
+        "Objectness"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.026Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.026Z",
+      "updatedAt": "2026-12-12T17:39:15.656Z"
+    },
+    {
+      "id": "concept_1797096660034",
+      "palaceId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "title": "Unified Faster R-CNN & Speed Leap (49s → 0.2s)",
+      "mnemonic": "Four losses in one symphony shrink detection from 49 seconds to a crisp 0.2-second blink.",
+      "location": "8",
+      "modelUrl": "assets/models/uploads/1797097155686_rcnn_locus8_speed_rocket_rings.glb",
+      "modelScale": {
+        "x": 0.92,
+        "y": 0.92,
+        "z": 0.92
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "position": {
+        "x": 6.5,
+        "y": 0.78,
+        "z": 3
+      },
+      "description": "Faster R-CNN combines RPN + Fast R-CNN detector in one shared network trained jointly with 4 losses, slashing test-time latency from 49s (R-CNN) and 2.3s (Fast R-CNN) to 0.2s.",
+      "notes": "4 Joint Losses: (1) RPN object/not-object, (2) RPN box coords, (3) Final class score, (4) Final box coords. Speed: R-CNN 49s | SPP-Net 4.3s | Fast R-CNN 2.3s | Faster R-CNN 0.2s.",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [
+        "Faster R-CNN",
+        "4 Joint Losses",
+        "Benchmark",
+        "Real-Time"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.034Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.034Z",
+      "updatedAt": "2026-12-12T17:39:15.707Z"
+    },
+    {
+      "id": "concept_1797098037283",
+      "palaceId": "bundle_1797097999345_ge40",
+      "userId": "user_001",
+      "title": "new",
+      "mnemonic": "",
+      "location": "1",
+      "modelUrl": "assets/models/uploads/1797098029171_rcnn_full_room_scene.glb",
+      "modelScale": {
+        "x": 0.001,
+        "y": 0.001,
+        "z": 0.001
+      },
+      "modelRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "position": {
+        "x": -6,
+        "y": 1.4,
+        "z": 0
+      },
+      "description": "",
+      "notes": "",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "tags": [],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:53:57.283Z"
+      },
+      "createdAt": "2026-12-12T17:53:57.283Z",
+      "updatedAt": "2026-12-12T17:53:57.283Z"
     }
   ],
   "decorations": [
@@ -806,6 +1261,627 @@
         "z": 0
       },
       "createdAt": "2026-09-10T09:12:06.839Z"
+    },
+    {
+      "id": "decor_1797096659972_1",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 1 Display Table",
+      "color": "#6B4C35",
+      "position": {
+        "x": -6.5,
+        "y": 0,
+        "z": 3
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:30:59.972Z"
+    },
+    {
+      "id": "decor_1797096659982_2",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 2 Display Table",
+      "color": "#6B4C35",
+      "position": {
+        "x": -6.5,
+        "y": 0,
+        "z": -0.5
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:30:59.982Z"
+    },
+    {
+      "id": "decor_1797096659996_3",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 3 Display Table",
+      "color": "#6B4C35",
+      "position": {
+        "x": -6.5,
+        "y": 0,
+        "z": -4
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:30:59.996Z"
+    },
+    {
+      "id": "decor_1797096660002_4",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 4 Display Table",
+      "color": "#4D5E78",
+      "position": {
+        "x": -2.2,
+        "y": 0,
+        "z": -4.2
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.002Z"
+    },
+    {
+      "id": "decor_1797096660017_5",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 5 Display Table",
+      "color": "#4D5E78",
+      "position": {
+        "x": 2.2,
+        "y": 0,
+        "z": -4.2
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.017Z"
+    },
+    {
+      "id": "decor_1797096660023_6",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 6 Display Table",
+      "color": "#4D5E78",
+      "position": {
+        "x": 6.5,
+        "y": 0,
+        "z": -4
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.023Z"
+    },
+    {
+      "id": "decor_1797096660028_7",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 7 Display Table",
+      "color": "#2E6A5C",
+      "position": {
+        "x": 6.5,
+        "y": 0,
+        "z": -0.5
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.028Z"
+    },
+    {
+      "id": "decor_1797096660042_8",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "table",
+      "label": "Locus 8 Display Table",
+      "color": "#2E6A5C",
+      "position": {
+        "x": 6.5,
+        "y": 0,
+        "z": 3
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.042Z"
+    },
+    {
+      "id": "decor_1797096660046_9",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "fireplace",
+      "label": "Gallery Hearth",
+      "color": "#4A3A2E",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -6.72
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.046Z"
+    },
+    {
+      "id": "decor_1797096660049_10",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "rug",
+      "label": "Center Gallery Rug",
+      "color": "#274463",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.3
+      },
+      "scale": {
+        "x": 1.7,
+        "y": 1,
+        "z": 1.7
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.049Z"
+    },
+    {
+      "id": "decor_1797096660052_11",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "small_table",
+      "label": "Center Reference Stand",
+      "color": "#6B4E3D",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.3
+      },
+      "scale": {
+        "x": 1.1,
+        "y": 1,
+        "z": 1.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.052Z"
+    },
+    {
+      "id": "decor_1797096660056_12",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "chair",
+      "label": "West Observation Chair",
+      "color": "#3A546E",
+      "position": {
+        "x": -1.8,
+        "y": 0,
+        "z": 0.6
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 130,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.056Z"
+    },
+    {
+      "id": "decor_1797096660065_13",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "chair",
+      "label": "East Observation Chair",
+      "color": "#3A546E",
+      "position": {
+        "x": 1.8,
+        "y": 0,
+        "z": 0.6
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -130,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.065Z"
+    },
+    {
+      "id": "decor_1797096660069_14",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "shelf",
+      "label": "R-CNN Archive Shelf I",
+      "color": "#5E432C",
+      "position": {
+        "x": -9.6,
+        "y": 0,
+        "z": 1.25
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.069Z"
+    },
+    {
+      "id": "decor_1797096660072_15",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "shelf",
+      "label": "R-CNN Archive Shelf II",
+      "color": "#5E432C",
+      "position": {
+        "x": -9.6,
+        "y": 0,
+        "z": -2.25
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.072Z"
+    },
+    {
+      "id": "decor_1797096660074_16",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "cabinet",
+      "label": "Left Entrance Archive Cabinet",
+      "color": "#5A4433",
+      "position": {
+        "x": -4.2,
+        "y": 0,
+        "z": 6.55
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.074Z"
+    },
+    {
+      "id": "decor_1797096660077_17",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "shelf",
+      "label": "Faster R-CNN Shelf I",
+      "color": "#5E432C",
+      "position": {
+        "x": 9.6,
+        "y": 0,
+        "z": 1.25
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.077Z"
+    },
+    {
+      "id": "decor_1797096660081_18",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "shelf",
+      "label": "Faster R-CNN Shelf II",
+      "color": "#5E432C",
+      "position": {
+        "x": 9.6,
+        "y": 0,
+        "z": -2.25
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.081Z"
+    },
+    {
+      "id": "decor_1797096660091_19",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "cabinet",
+      "label": "Right Entrance Archive Cabinet",
+      "color": "#5A4433",
+      "position": {
+        "x": 4.2,
+        "y": 0,
+        "z": 6.55
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.091Z"
+    },
+    {
+      "id": "decor_1797096660094_20",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "plant",
+      "label": "SW Corner Plant",
+      "color": "#2F7A4D",
+      "position": {
+        "x": -9,
+        "y": 0,
+        "z": 5.9
+      },
+      "scale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.094Z"
+    },
+    {
+      "id": "decor_1797096660096_21",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "plant",
+      "label": "SE Corner Plant",
+      "color": "#2F7A4D",
+      "position": {
+        "x": 9,
+        "y": 0,
+        "z": 5.9
+      },
+      "scale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.096Z"
+    },
+    {
+      "id": "decor_1797096660099_22",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "plant",
+      "label": "NW Corner Plant",
+      "color": "#2F7A4D",
+      "position": {
+        "x": -9,
+        "y": 0,
+        "z": -5.9
+      },
+      "scale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.099Z"
+    },
+    {
+      "id": "decor_1797096660101_23",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "plant",
+      "label": "NE Corner Plant",
+      "color": "#2F7A4D",
+      "position": {
+        "x": 9,
+        "y": 0,
+        "z": -5.9
+      },
+      "scale": {
+        "x": 1.1,
+        "y": 1.1,
+        "z": 1.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.101Z"
+    },
+    {
+      "id": "decor_1797096660103_24",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "lamp",
+      "label": "R-CNN Wing Lamp",
+      "color": "#C8A252",
+      "position": {
+        "x": -8.6,
+        "y": 0,
+        "z": 4.3
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.103Z"
+    },
+    {
+      "id": "decor_1797096660110_25",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "lamp",
+      "label": "Back-Left Gallery Lamp",
+      "color": "#C8A252",
+      "position": {
+        "x": -4.4,
+        "y": 0,
+        "z": -5.6
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.110Z"
+    },
+    {
+      "id": "decor_1797096660117_26",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "lamp",
+      "label": "Back-Right Gallery Lamp",
+      "color": "#C8A252",
+      "position": {
+        "x": 4.4,
+        "y": 0,
+        "z": -5.6
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.117Z"
+    },
+    {
+      "id": "decor_1797096660119_27",
+      "palaceId": "bundle_1797096659099_55qd",
+      "type": "lamp",
+      "label": "Faster R-CNN Wing Lamp",
+      "color": "#C8A252",
+      "position": {
+        "x": 8.6,
+        "y": 0,
+        "z": 4.3
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "createdAt": "2026-12-12T17:31:00.119Z"
     }
   ],
   "quizQuestions": [
@@ -1307,6 +2383,208 @@
       "correctAnswerIndex": 1,
       "explanation": "**Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
       "createdAt": "2026-12-10T23:27:18.872Z"
+    },
+    {
+      "id": "quiz_1797004441291_dwj2",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441077_9atd",
+      "topicId": "node_1797004441148_f7ha",
+      "testId": "test_auto_1797004441291",
+      "question": "Which statement accurately describes \"Entropy (S)\" in Entropy & Reversible Processes?",
+      "questionType": "multiple-choice",
+      "options": [
+        "Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+        "Total entropy of an isolated system never decreases during spontaneous processes."
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Entropy (S): Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+      "createdAt": "2026-12-11T15:54:01.291Z"
+    },
+    {
+      "id": "quiz_1797004441291_n4ve",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441077_9atd",
+      "topicId": "node_1797004441148_f7ha",
+      "testId": "test_auto_1797004441291",
+      "question": "Which statement accurately describes \"Second Law\" in Entropy & Reversible Processes?",
+      "questionType": "multiple-choice",
+      "options": [
+        "Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+        "Total entropy of an isolated system never decreases during spontaneous processes."
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Second Law: Total entropy of an isolated system never decreases during spontaneous processes.",
+      "createdAt": "2026-12-11T15:54:01.291Z"
+    },
+    {
+      "id": "quiz_1797004441291_fd5q",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441077_9atd",
+      "topicId": "node_1797004441148_f7ha",
+      "testId": "test_auto_1797004441291",
+      "question": "Complete the statement accurately: \"**______ (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..\"",
+      "questionType": "multiple-choice",
+      "options": [
+        "second",
+        "entropy",
+        "total",
+        "isolated"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "**Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+      "createdAt": "2026-12-11T15:54:01.291Z"
+    },
+    {
+      "id": "quiz_1797095108338_7x1r",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108193_kihv",
+      "topicId": "node_1797095108236_423a",
+      "testId": "test_auto_1797095108338",
+      "question": "Which statement accurately describes \"Entropy (S)\" in Entropy & Reversible Processes?",
+      "questionType": "multiple-choice",
+      "options": [
+        "Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+        "Total entropy of an isolated system never decreases during spontaneous processes."
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Entropy (S): Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+      "createdAt": "2026-12-12T17:05:08.338Z"
+    },
+    {
+      "id": "quiz_1797095108338_egr5",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108193_kihv",
+      "topicId": "node_1797095108236_423a",
+      "testId": "test_auto_1797095108338",
+      "question": "Which statement accurately describes \"Second Law\" in Entropy & Reversible Processes?",
+      "questionType": "multiple-choice",
+      "options": [
+        "Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+        "Total entropy of an isolated system never decreases during spontaneous processes."
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Second Law: Total entropy of an isolated system never decreases during spontaneous processes.",
+      "createdAt": "2026-12-12T17:05:08.338Z"
+    },
+    {
+      "id": "quiz_1797095108338_1tgm",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108193_kihv",
+      "topicId": "node_1797095108236_423a",
+      "testId": "test_auto_1797095108338",
+      "question": "Complete the statement accurately: \"**______ (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..\"",
+      "questionType": "multiple-choice",
+      "options": [
+        "second",
+        "entropy",
+        "total",
+        "isolated"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "**Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+      "createdAt": "2026-12-12T17:05:08.338Z"
+    },
+    {
+      "id": "quiz_1797096660280_0_c14w",
+      "testId": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "conceptId": "concept_1797096659968",
+      "palaceId": "bundle_1797096659099_55qd",
+      "question": "Approximately how many region proposals does Selective Search generate per image in R-CNN?",
+      "questionType": "multiple-choice",
+      "options": [
+        "~200 proposals",
+        "~2,000 proposals",
+        "~20,000 proposals",
+        "~50 proposals"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "R-CNN uses Selective Search to generate approximately 2,000 candidate region proposals per image."
+    },
+    {
+      "id": "quiz_1797096660280_1_oq4g",
+      "testId": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "conceptId": "concept_1797096659993",
+      "palaceId": "bundle_1797096659099_55qd",
+      "question": "Why is R-CNN's training pipeline considered expensive and post-hoc?",
+      "questionType": "multiple-choice",
+      "options": [
+        "It uses an RPN on GPU before AlexNet",
+        "It caches ~200 GB of pool5 features to disk and trains SVMs/bbox regressors separately without updating CNN weights",
+        "It runs RoI Pooling on 7×7 grids with Smooth L1 loss",
+        "It replaces Softmax with 1,000 binary regressors"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "R-CNN extracts and saves ~200 GB of pool5 features to disk, then trains per-class binary SVMs and linear bbox regressors post-hoc."
+    },
+    {
+      "id": "quiz_1797096660280_2_n3us",
+      "testId": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "conceptId": "concept_1797096660006",
+      "palaceId": "bundle_1797096659099_55qd",
+      "question": "In the Fast R-CNN paper, what fixed output spatial size (H × W) does the RoI Pooling layer produce for each proposal?",
+      "questionType": "multiple-choice",
+      "options": [
+        "3 × 3",
+        "5 × 5",
+        "7 × 7",
+        "14 × 14"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Fast R-CNN uses H = 7 and W = 7 so RoI Pooling produces 512 × 7 × 7 features compatible with the first FC layer."
+    },
+    {
+      "id": "quiz_1797096660281_3_p1fj",
+      "testId": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "conceptId": "concept_1797096660020",
+      "palaceId": "bundle_1797096659099_55qd",
+      "question": "Which multi-task loss is used to train Fast R-CNN end-to-end?",
+      "questionType": "multiple-choice",
+      "options": [
+        "Hinge loss + L2 loss",
+        "Log loss + Smooth L1 loss",
+        "Triplet loss + Cosine loss",
+        "Dice loss + MSE loss"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Fast R-CNN jointly trains its Linear+Softmax classifier and bounding-box regressor using Log loss + Smooth L1 loss."
+    },
+    {
+      "id": "quiz_1797096660281_4_jp0a",
+      "testId": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "conceptId": "concept_1797096660026",
+      "palaceId": "bundle_1797096659099_55qd",
+      "question": "How fast does Faster R-CNN's Region Proposal Network (RPN) generate proposals compared to Selective Search (~2 seconds)?",
+      "questionType": "multiple-choice",
+      "options": [
+        "~500 ms",
+        "~100 ms",
+        "~10 ms",
+        "~1.5 seconds"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Replacing CPU Selective Search (~2s) with a convolutional RPN reduces proposal generation time to ~10 ms per image."
+    },
+    {
+      "id": "quiz_1797096660281_5_w653",
+      "testId": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "conceptId": "concept_1797096660034",
+      "palaceId": "bundle_1797096659099_55qd",
+      "question": "According to the R-CNN Test-Time Speed comparison, how fast is Faster R-CNN per image?",
+      "questionType": "multiple-choice",
+      "options": [
+        "4.3s",
+        "2.3s",
+        "0.2s",
+        "0.9s"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Test-time speeds are: R-CNN 49s, SPP-Net 4.3s, Fast R-CNN 2.3s, and Faster R-CNN 0.2s."
     }
   ],
   "customTests": [
@@ -1405,6 +2683,58 @@
         "quiz_1796945238872_0cks"
       ],
       "createdAt": "2026-12-10T23:27:18.872Z"
+    },
+    {
+      "id": "test_auto_1797004441291",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "title": "Entropy & Reversible Processes — Auto Practice Test",
+      "description": "Auto-generated diagnostic quiz from Entropy & Reversible Processes (local-heuristic)",
+      "palaceId": "bundle_1797004441077_9atd",
+      "topicId": "node_1797004441148_f7ha",
+      "isCommunity": false,
+      "questionIds": [
+        "quiz_1797004441291_dwj2",
+        "quiz_1797004441291_n4ve",
+        "quiz_1797004441291_fd5q"
+      ],
+      "createdAt": "2026-12-11T15:54:01.292Z"
+    },
+    {
+      "id": "test_auto_1797095108338",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "title": "Entropy & Reversible Processes — Auto Practice Test",
+      "description": "Auto-generated diagnostic quiz from Entropy & Reversible Processes (local-heuristic)",
+      "palaceId": "bundle_1797095108193_kihv",
+      "topicId": "node_1797095108236_423a",
+      "isCommunity": false,
+      "questionIds": [
+        "quiz_1797095108338_7x1r",
+        "quiz_1797095108338_egr5",
+        "quiz_1797095108338_1tgm"
+      ],
+      "createdAt": "2026-12-12T17:05:08.338Z"
+    },
+    {
+      "id": "test_1797096660280_thj5ik",
+      "userId": "user_001",
+      "authorName": "Mayank Dixit",
+      "title": "R-CNN, Fast R-CNN & Faster R-CNN Mastery Test",
+      "description": "Verify your understanding of Selective Search, AlexNet feature caching, 7×7 RoI Pooling, Multi-Task Loss, RPN anchors, and test-time speedups.",
+      "conceptId": null,
+      "palaceId": "bundle_1797096659099_55qd",
+      "isCommunity": true,
+      "questionIds": [
+        "quiz_1797096660280_0_c14w",
+        "quiz_1797096660280_1_oq4g",
+        "quiz_1797096660280_2_n3us",
+        "quiz_1797096660281_3_p1fj",
+        "quiz_1797096660281_4_jp0a",
+        "quiz_1797096660281_5_w653"
+      ],
+      "questionCount": 6,
+      "createdAt": "2026-12-12T17:31:00.281Z"
     }
   ],
   "flashcards": [
@@ -2081,6 +3411,527 @@
       },
       "createdAt": "2026-12-10T23:27:18.896Z",
       "updatedAt": "2026-12-10T23:27:18.896Z"
+    },
+    {
+      "id": "fc_1797004441274_tj2v",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441077_9atd",
+      "conceptId": null,
+      "topicId": "node_1797004441148_f7ha",
+      "front": "In Entropy & Reversible Processes, what is the role or definition of \"Entropy (S)\"?",
+      "back": "Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+      "hint": "Key concept: Entropy (S)",
+      "tags": [
+        "Entropy & Reversible Processes"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-11T15:54:01.274Z"
+      },
+      "createdAt": "2026-12-11T15:54:01.274Z",
+      "updatedAt": "2026-12-11T15:54:01.274Z"
+    },
+    {
+      "id": "fc_1797004441274_ftrg",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441077_9atd",
+      "conceptId": null,
+      "topicId": "node_1797004441148_f7ha",
+      "front": "In Entropy & Reversible Processes, what is the role or definition of \"Second Law\"?",
+      "back": "Total entropy of an isolated system never decreases during spontaneous processes.",
+      "hint": "Key concept: Second Law",
+      "tags": [
+        "Entropy & Reversible Processes"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-11T15:54:01.274Z"
+      },
+      "createdAt": "2026-12-11T15:54:01.274Z",
+      "updatedAt": "2026-12-11T15:54:01.274Z"
+    },
+    {
+      "id": "fc_1797004441274_y46a",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441077_9atd",
+      "conceptId": null,
+      "topicId": "node_1797004441148_f7ha",
+      "front": "Fill in the missing term (Entropy & Reversible Processes): **________ (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+      "back": "entropy — **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+      "hint": "Starts with \"EN...\" (7 letters)",
+      "tags": [
+        "Entropy & Reversible Processes",
+        "entropy"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-11T15:54:01.274Z"
+      },
+      "createdAt": "2026-12-11T15:54:01.274Z",
+      "updatedAt": "2026-12-11T15:54:01.274Z"
+    },
+    {
+      "id": "fc_1797004441340_4s7m",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441327_0mhk",
+      "conceptId": null,
+      "topicId": "node_1797004441332_7xj5",
+      "front": "What is the key condition required to apply Binary Search on an answer space?",
+      "back": "Monotonicity: if predicate P(x) is false/true, all values on one side satisfy the same condition.",
+      "hint": "Think monotonic predicate",
+      "tags": [
+        "Algorithms",
+        "Binary Search"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-11T15:54:01.340Z"
+      },
+      "createdAt": "2026-12-11T15:54:01.340Z",
+      "updatedAt": "2026-12-11T15:54:01.340Z"
+    },
+    {
+      "id": "fc_1797004441340_ky6a",
+      "userId": "user_001",
+      "palaceId": "bundle_1797004441327_0mhk",
+      "conceptId": null,
+      "topicId": "node_1797004441335_jkq5",
+      "front": "What are the two defining properties of a Dynamic Programming problem?",
+      "back": "1) Optimal Substructure and 2) Overlapping Subproblems.",
+      "hint": "Substructure + Subproblems",
+      "tags": [
+        "Algorithms",
+        "Dynamic Programming"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-11T15:54:01.340Z"
+      },
+      "createdAt": "2026-12-11T15:54:01.340Z",
+      "updatedAt": "2026-12-11T15:54:01.340Z"
+    },
+    {
+      "id": "fc_1797095108331_w0n6",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108193_kihv",
+      "conceptId": null,
+      "topicId": "node_1797095108236_423a",
+      "front": "In Entropy & Reversible Processes, what is the role or definition of \"Entropy (S)\"?",
+      "back": "Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`).",
+      "hint": "Key concept: Entropy (S)",
+      "tags": [
+        "Entropy & Reversible Processes"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:05:08.331Z"
+      },
+      "createdAt": "2026-12-12T17:05:08.331Z",
+      "updatedAt": "2026-12-12T17:05:08.331Z"
+    },
+    {
+      "id": "fc_1797095108331_49y6",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108193_kihv",
+      "conceptId": null,
+      "topicId": "node_1797095108236_423a",
+      "front": "In Entropy & Reversible Processes, what is the role or definition of \"Second Law\"?",
+      "back": "Total entropy of an isolated system never decreases during spontaneous processes.",
+      "hint": "Key concept: Second Law",
+      "tags": [
+        "Entropy & Reversible Processes"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:05:08.331Z"
+      },
+      "createdAt": "2026-12-12T17:05:08.331Z",
+      "updatedAt": "2026-12-12T17:05:08.331Z"
+    },
+    {
+      "id": "fc_1797095108331_35yi",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108193_kihv",
+      "conceptId": null,
+      "topicId": "node_1797095108236_423a",
+      "front": "Fill in the missing term (Entropy & Reversible Processes): **________ (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+      "back": "entropy — **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+      "hint": "Starts with \"EN...\" (7 letters)",
+      "tags": [
+        "Entropy & Reversible Processes",
+        "entropy"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:05:08.331Z"
+      },
+      "createdAt": "2026-12-12T17:05:08.331Z",
+      "updatedAt": "2026-12-12T17:05:08.331Z"
+    },
+    {
+      "id": "fc_1797095108382_63pb",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108375_7yjz",
+      "conceptId": null,
+      "topicId": "node_1797095108378_e1va",
+      "front": "What is the key condition required to apply Binary Search on an answer space?",
+      "back": "Monotonicity: if predicate P(x) is false/true, all values on one side satisfy the same condition.",
+      "hint": "Think monotonic predicate",
+      "tags": [
+        "Algorithms",
+        "Binary Search"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:05:08.382Z"
+      },
+      "createdAt": "2026-12-12T17:05:08.382Z",
+      "updatedAt": "2026-12-12T17:05:08.382Z"
+    },
+    {
+      "id": "fc_1797095108382_nmey",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095108375_7yjz",
+      "conceptId": null,
+      "topicId": "node_1797095108379_0xor",
+      "front": "What are the two defining properties of a Dynamic Programming problem?",
+      "back": "1) Optimal Substructure and 2) Overlapping Subproblems.",
+      "hint": "Substructure + Subproblems",
+      "tags": [
+        "Algorithms",
+        "Dynamic Programming"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:05:08.382Z"
+      },
+      "createdAt": "2026-12-12T17:05:08.382Z",
+      "updatedAt": "2026-12-12T17:05:08.382Z"
+    },
+    {
+      "id": "fc_1797095826605_60cy",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095587253_9jv8",
+      "topicId": "node_1797095825862_r89u",
+      "conceptId": null,
+      "front": "In Net Sec [2018Jan]L-4, what is the role or definition of \"DES\"?",
+      "back": "Key Generation",
+      "hint": "Key concept: DES",
+      "tags": [
+        "Net Sec [2018Jan]L-4"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:17:06.605Z"
+      },
+      "createdAt": "2026-12-12T17:17:06.605Z",
+      "updatedAt": "2026-12-12T17:17:06.605Z"
+    },
+    {
+      "id": "fc_1797095826605_s9c1",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095587253_9jv8",
+      "topicId": "node_1797095825862_r89u",
+      "conceptId": null,
+      "front": "In Net Sec [2018Jan]L-4, what is the role or definition of \"DES\"?",
+      "back": "Key Generation…",
+      "hint": "Key concept: DES",
+      "tags": [
+        "Net Sec [2018Jan]L-4"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:17:06.605Z"
+      },
+      "createdAt": "2026-12-12T17:17:06.605Z",
+      "updatedAt": "2026-12-12T17:17:06.605Z"
+    },
+    {
+      "id": "fc_1797095826605_j5td",
+      "userId": "user_001",
+      "palaceId": "bundle_1797095587253_9jv8",
+      "topicId": "node_1797095825862_r89u",
+      "conceptId": null,
+      "front": "In Net Sec [2018Jan]L-4, what is the role or definition of \"DES\"?",
+      "back": "Key Generation…",
+      "hint": "Key concept: DES",
+      "tags": [
+        "Net Sec [2018Jan]L-4"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:17:06.605Z"
+      },
+      "createdAt": "2026-12-12T17:17:06.605Z",
+      "updatedAt": "2026-12-12T17:17:06.605Z"
+    },
+    {
+      "id": "fc_1797096660227_oc5pea",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096659976",
+      "topicId": "node_1797096660153_oo3c",
+      "front": "How many region proposals does Selective Search generate in R-CNN, and how are they fed to AlexNet?",
+      "back": "Selective Search generates ~2,000 region proposals per image; each is cropped and warped to a fixed 224×224×3 square and run independently through AlexNet.",
+      "hint": "2k proposals, fixed square input",
+      "tags": [
+        "R-CNN",
+        "Selective Search"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.227Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.227Z",
+      "updatedAt": "2026-12-12T17:31:00.227Z"
+    },
+    {
+      "id": "fc_1797096660231_xapul6",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096659993",
+      "topicId": "node_1797096660166_1xz6",
+      "front": "Why does R-CNN need ~200 GB of disk space during training on PASCAL?",
+      "back": "In Step 3 of R-CNN training, pool5 CNN features are extracted for all ~2,000 warped region proposals across every training image and saved to disk for post-hoc SVM and bbox regressor training.",
+      "hint": "Step 3 feature caching",
+      "tags": [
+        "R-CNN",
+        "Training"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.231Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.231Z",
+      "updatedAt": "2026-12-12T17:31:00.231Z"
+    },
+    {
+      "id": "fc_1797096660241_udu009",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096659993",
+      "topicId": "node_1797096660166_1xz6",
+      "front": "What are the 3 main problems of original R-CNN?",
+      "back": "1) Very slow at test time (~47-49s/image) due to 2,000 separate CNN forward passes; 2) SVMs and bbox regressors are post-hoc (CNN features don't update from them); 3) Complex multi-stage training pipeline.",
+      "hint": "Speed, post-hoc heads, multi-stage",
+      "tags": [
+        "R-CNN",
+        "Limitations"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.241Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.241Z",
+      "updatedAt": "2026-12-12T17:31:00.241Z"
+    },
+    {
+      "id": "fc_1797096660245_y4ehqu",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096659993",
+      "topicId": "node_1797096660166_1xz6",
+      "front": "What is the purpose of Non-Maximum Suppression (NMS) in R-CNN?",
+      "back": "NMS eliminates duplicate or highly overlapping bounding boxes, retaining only the most confident non-overlapping final detections.",
+      "hint": "Duplicate box pruning",
+      "tags": [
+        "R-CNN",
+        "NMS"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.245Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.245Z",
+      "updatedAt": "2026-12-12T17:31:00.245Z"
+    },
+    {
+      "id": "fc_1797096660248_rpirai",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096659998",
+      "topicId": "node_1797096660171_h9e3",
+      "front": "How does Fast R-CNN avoid running 2,000 separate CNN forward passes?",
+      "back": "Fast R-CNN passes the entire image through the backbone ConvNet once to get a shared conv5 feature map, then extracts per-proposal fixed features using the RoI Pooling layer.",
+      "hint": "Whole-image forward pass + RoI Pooling",
+      "tags": [
+        "Fast R-CNN"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.248Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.248Z",
+      "updatedAt": "2026-12-12T17:31:00.248Z"
+    },
+    {
+      "id": "fc_1797096660251_hf4w5t",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096660006",
+      "topicId": "node_1797096660171_h9e3",
+      "front": "How does the RoI Pooling layer work in Fast R-CNN?",
+      "back": "It is a 1-level SPP layer that divides each projected (h × w) RoI window into an H × W grid (7 × 7 in Fast R-CNN) of sub-windows (h/H × w/W) and applies max pooling in each sub-window per channel, yielding a fixed 512×7×7 output.",
+      "hint": "1-level SPP, 7×7 grid max pooling",
+      "tags": [
+        "Fast R-CNN",
+        "RoI Pooling"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.251Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.251Z",
+      "updatedAt": "2026-12-12T17:31:00.251Z"
+    },
+    {
+      "id": "fc_1797096660253_l30x4f",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096660020",
+      "topicId": "node_1797096660176_lxt0",
+      "front": "What two losses form Fast R-CNN's Multi-Task Loss?",
+      "back": "Log loss (for the Linear + Softmax classifier branch) + Smooth L1 loss (for the category-specific bounding-box regression branch).",
+      "hint": "Classification + BBox regression",
+      "tags": [
+        "Fast R-CNN",
+        "Loss"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.253Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.253Z",
+      "updatedAt": "2026-12-12T17:31:00.253Z"
+    },
+    {
+      "id": "fc_1797096660260_edwj52",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096660026",
+      "topicId": "node_1797096660189_xuxn",
+      "front": "What architectural bottleneck in Fast R-CNN does Faster R-CNN eliminate, and how?",
+      "back": "Faster R-CNN replaces slow CPU Selective Search (~2s/image) with a convolutional Region Proposal Network (RPN) sharing conv layers with the detector, cutting proposal time to ~10 ms.",
+      "hint": "CPU Selective Search -> RPN",
+      "tags": [
+        "Faster R-CNN",
+        "RPN"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.260Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.260Z",
+      "updatedAt": "2026-12-12T17:31:00.260Z"
+    },
+    {
+      "id": "fc_1797096660268_y85yai",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096660026",
+      "topicId": "node_1797096660196_c2ta",
+      "front": "What are the two output layers of Faster R-CNN's RPN, and how many conv layers do ZFNet vs VGG-16 share?",
+      "back": "RPN outputs a 2-score Box-Classification (cls) objectness layer and a 4-D Box-Regression (reg) layer. ZFNet shares 5 conv layers (256-d); VGG-16 shares 13 conv layers (512-d).",
+      "hint": "cls (2) + reg (4-D); ZFNet 5 / VGG-16 13",
+      "tags": [
+        "Faster R-CNN",
+        "RPN"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.268Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.268Z",
+      "updatedAt": "2026-12-12T17:31:00.268Z"
+    },
+    {
+      "id": "fc_1797096660274_3oi26y",
+      "userId": "user_001",
+      "palaceId": "bundle_1797096659099_55qd",
+      "conceptId": "concept_1797096660034",
+      "topicId": "node_1797096660196_c2ta",
+      "front": "Compare the test-time speed per image across R-CNN, SPP-Net, Fast R-CNN, and Faster R-CNN.",
+      "back": "R-CNN: 49s -> SPP-Net: 4.3s -> Fast R-CNN: 2.3s -> Faster R-CNN: 0.2s.",
+      "hint": "49 -> 4.3 -> 2.3 -> 0.2",
+      "tags": [
+        "Benchmark",
+        "Speed"
+      ],
+      "sm2": {
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "lastReviewed": null,
+        "nextReviewDate": "2026-12-12T17:31:00.274Z"
+      },
+      "createdAt": "2026-12-12T17:31:00.274Z",
+      "updatedAt": "2026-12-12T17:31:00.274Z"
     }
   ],
   "testSubmissions": [
@@ -2630,6 +4481,46 @@
       "easeFactor": 2.56,
       "interval": 5699,
       "reviewedAt": "2026-12-10T23:27:17.425Z"
+    },
+    {
+      "id": "rev_1797004439874",
+      "userId": "user_001",
+      "conceptId": "concept_astro_001",
+      "quality": 5,
+      "repetitions": 11,
+      "easeFactor": 2.66,
+      "interval": 14589,
+      "reviewedAt": "2026-12-11T15:53:59.874Z"
+    },
+    {
+      "id": "rev_1797004439888_c34uq",
+      "userId": "user_001",
+      "conceptId": "concept_astro_001",
+      "quality": 4,
+      "repetitions": 12,
+      "easeFactor": 2.66,
+      "interval": 38807,
+      "reviewedAt": "2026-12-11T15:53:59.888Z"
+    },
+    {
+      "id": "rev_1797095107182",
+      "userId": "user_001",
+      "conceptId": "concept_astro_001",
+      "quality": 5,
+      "repetitions": 13,
+      "easeFactor": 2.76,
+      "interval": 103227,
+      "reviewedAt": "2026-12-12T17:05:07.182Z"
+    },
+    {
+      "id": "rev_1797095107202_s6z7b",
+      "userId": "user_001",
+      "conceptId": "concept_astro_001",
+      "quality": 4,
+      "repetitions": 14,
+      "easeFactor": 2.76,
+      "interval": 284907,
+      "reviewedAt": "2026-12-12T17:05:07.202Z"
     }
   ],
   "bundleNodes": [
@@ -2942,6 +4833,310 @@
       ],
       "createdAt": "2026-09-04T09:20:00.000Z",
       "updatedAt": "2026-09-04T09:20:00.000Z"
+    },
+    {
+      "id": "node_1797005069887_nsu9",
+      "bundleId": "bundle_1797005069883_g539",
+      "userId": "user_001",
+      "parentId": null,
+      "nodeType": "subject",
+      "title": "CNN Architecture",
+      "summary": "Master this for DL Lab Exam",
+      "contentMarkdown": "# CNN Architecture\n\n**Learning Goal:** Master this for DL Lab Exam\n\nAdd units, chapters, topics, or import notes to begin.",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 1,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-11T16:04:29.887Z",
+      "updatedAt": "2026-12-11T16:04:29.887Z"
+    },
+    {
+      "id": "node_1797095587255_jntf",
+      "bundleId": "bundle_1797095587253_9jv8",
+      "userId": "user_001",
+      "parentId": null,
+      "nodeType": "subject",
+      "title": "DES Encryption Algorithm",
+      "summary": "- Initial permutation.\n- Expansion P-box.\n- XOR with round key.\n- S-box substitution.\n- P-box permutation.\n- Sixteen Feistel rounds",
+      "contentMarkdown": "# DES Encryption Algorithm\n\n- Initial permutation.\n- Expansion P-box.\n- XOR with round key.\n- S-box substitution.\n- P-box permutation.\n- Sixteen Feistel rounds",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 1,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:13:07.255Z",
+      "updatedAt": "2026-12-12T17:13:07.255Z"
+    },
+    {
+      "id": "node_1797095825862_r89u",
+      "bundleId": "bundle_1797095587253_9jv8",
+      "userId": "user_001",
+      "parentId": "node_1797095587255_jntf",
+      "nodeType": "topic",
+      "title": "Net Sec [2018Jan]L-4",
+      "summary": "1 Data Encryption Standard (DES) 1 of 41 Objectives • To define the basic structure of DES • To describe the details of building elements of",
+      "contentMarkdown": "1\nData Encryption Standard (DES)\n\n-- 1 of 41 --\n\nObjectives\n• To define the basic structure of DES\n• To describe the details of building elements of DES\n• To describe the round keys generation process\n• To analyze DES\n2\n\n-- 2 of 41 --\n\nata Encryption Standard\n• The Data Encryption Standard (DES) is a symmetric-key block\ncipher published by the National Institute of Standards and\nTechnology (NIST).\n• In 1973, NIST published a request for proposals for a national\nsymmetric-key cryptosystem. A proposal from IBM, a\nmodification of a project called Lucifer, was accepted as DES.\n• DES was published in the Federal Register in March 1975 as a\ndraft of the Federal Information Processing Standard (FIPS).\n3\n\n-- 3 of 41 --\n\nDES is a block cipher (64 bits)\nOverview of DES\n4\n\n-- 4 of 41 --\n\nDES Structure\n• The encryption process is made of\n One initial permutation box (P-Box)\n One final permutation box (P-box)\n Sixteen Feistel rounds.\n5\n\n-- 5 of 41 --\n\nES: General structure\n6\n\n-- 6 of 41 --\n\nES: Initial permutation\n7\n\n-- 7 of 41 --\n\nES: Final permutation\n8\n\n-- 8 of 41 --\n\nDES uses 16 rounds. Each round of DES is a Feistel cipher.\nFigure: A round in\nDES (encryption site)\nDES: Rounds\n9\n\n-- 9 of 41 --\n\nDES Function\n• The heart of DES is the DES\nfunction.\n• The DES function applies a 48-\nbit key to the rightmost 32 bits\nto produce a 32-bit output.\n10\n\n-- 10 of 41 --\n\nExpansion P-box\nSince RI−1 is a 32-bit input and KI is a 48-bit key, we first need to\nexpand RI−1 to 48 bits.\nDES Function…\n11\n\n-- 11 of 41 --\n\nExpansion P-box table\nDES Function…\n12\n\n-- 12 of 41 --\n\nDES Function…\nWhitener (XOR)\n• After the expansion permutation, DES\nuses the XOR operation on the\nexpanded right section and the round\nkey.\n• Both the right section and the key are\n48-bits in length.\n• The round key is used only in this\noperation.\n13\n\n-- 13 of 41 --\n\nDES Function…\nS-Boxes\n• The S-boxes do the real mixing\n(confusion).\n• DES uses 8 S-boxes, each with a 6-bit\ninput and a 4-bit output.\n14\n\n-- 14 of 41 --\n\nS-box rule\nDES Function…\n15\n\n-- 15 of 41 --\n\nThe permutation for S-box 1\nDES Function…\nThe input is 100011, then the output is 1100\n16\n\n-- 16 of 41 --\n\nDES Function…\n17\n\n-- 17 of 41 --\n\nDES Function…\n18\n\n-- 18 of 41 --\n\nDES Function…\n19\n\n-- 19 of 41 --\n\nStraight Permutation\nDES Function…\n20\n\n-- 20 of 41 --\n\n21\n\n-- 21 of 41 --\n\nDES: Key Generation\nThe round-key generator creates sixteen 48-bit keys out of a 56-\nbit cipher key.\n22\n\n-- 22 of 41 --\n\n23\nDES: Key\nGeneration…\n\n-- 23 of 41 --\n\nCircular Shift\nAnother component found in some modern block\nciphers is the circular shift operation.\nCircular shifting an 8-bit word to the left or right\n24\n\n-- 24 of 41 --\n\n56 bit key generation from initial 64 bit key\nDES: Key Generation…\n25\n\n-- 25 of 41 --\n\nParity-bit drop table\nDES: Key Generation…\n26\nDrops the parity bits and then permutes the rest of the bits\naccording to the table.\n\n-- 26 of 41 --\n\nDES: Key Generation…\nShift Left\n• The key is divided into two 28-bit parts\n• Each part is shifted left (circular) one or two bits\n• After shifting, two parts are then combined to form a 56 bit-bit\npart\n27\n\n-- 27 of 41 --\n\nDES: Key Generation…\nKey-compression table\n• The compression P-box changes the 56 bits key to 48 bits key,\nwhich is used as a key for the corresponding round\n28\n\n-- 28 of 41 --\n\nDES: Properties\n• Two desired properties of a block cipher are the avalanche\neffect and the completeness.\n• Avalanche effect: It means a small change in plaintext/key\nshould create a significant change in the ciphertext. DES has\nbeen proved to be strong with regard to this property.\n• Completeness: It means that each bit in ciphertext needs to be\ndependent on many bits on the plaintext. The P-boxes and S-\nboxes show a very strong completeness effect.\n29\n\n-- 29 of 41 --\n\nDES: Properties…\n• Avalanche effect:\n30\nNumber of bit differences\n\n-- 30 of 41 --\n\nDES Keys\n31\n\n-- 31 of 41 --\n\nDES Keys…\n32\n\n-- 32 of 41 --\n\nDouble encryption and decryption with a weak key\nDES Keys…\n33\n\n-- 33 of 41 --\n\nDES Keys…\n34\n\n-- 34 of 41 --\n\nA pair of semi-weak keys in encryption and decryption\nDES Keys…\n36\n\n-- 35 of 41 --\n\nPossible weak key\nDES Keys…\n37\n\n-- 36 of 41 --\n\n It uses two keys K1 and K2.\n First, it performs DES on the plaintext P using the key K1.\nD =(EK1(P))\n It again performs DES on D using the key K2.\nC=EK2(D)=EK2(EK1(P)), P=DK1(EK2(C))\n38\nDouble DES\n\n-- 37 of 41 --\n\n39\nTriple-DES with Three-Keys\n\n-- 38 of 41 --\n\n40\nTriple-DES with Two-Keys\n\n-- 39 of 41 --\n\nDES security discussion\n41\n1- Brute Force Attack\nBrute Force is the most simple and practical way to break a cipher. It consists in trying every\nkey combination possible until the right one is found. Having the right key you can then break\nthe cipher and read what was ciphered. The number of possibilities is determined by the\nkeys size in bits, since DES only has a 64 bit key, the number of combinations is rather\nsmall and a personal computer can break it in a few days. This was the main reason why\nDES lost its credibility and began not to be used.\n2.1- Differential cryptanalysis (DC)\nRediscovered by Adi Shamir and Eli Biham back in the 80's, that claimed that in order to break\nall the 16 rounds of the DES, there were required 2^49 chosen texts. Since DES was\ndesigned to be DC resistant, this was for sure a glitch that could make a faster attack, because\nthe possibilities are not infinite like in brute force, but still it might be as bad, because the\nattacker needs to be lucky to find a suitable text not beyond the 2^49 attempt.\n\n-- 40 of 41 --\n\nDES security discussion\n42\n2.2- Linear cryptanalysis (LC)\nIn 1993 Mitsuru Matsui discovered that using his method there were \"only\" needed 2^43 Known\nplaintexts. This was the first reported experimental LC to DES, and although it's only theoretical it\nshows once again that DES is breakable specially taking into account that DES was not designed to\ndeal with this kind of attack. Still, there are a lot of texts to test, might not be as practical as brute\nforce.\n2.3- Davies Attack(DA)\nDavies attack was first suggested by Donald Davies in the 80's and was a specialized attack that\nonly applies to DES. The LC and DC are general attacks suitable for a lot more algorithms. Davies\nsaid that to break the DES it is required 2^50 Known plaintexts with a success rate of 51%.\n\n-- 41 of 41 --",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 2,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:17:05.862Z",
+      "updatedAt": "2026-12-12T17:17:29.483Z"
+    },
+    {
+      "id": "node_1797096659102_ot0u",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": null,
+      "nodeType": "subject",
+      "title": "R-CNN, Fast R-CNN & Faster R-CNN",
+      "summary": "Master the full progression from R-CNN (49s) to Fast R-CNN (2.3s) to Faster R-CNN (0.2s), including RoI Pooling, RPN anchors, and multi-task training.",
+      "contentMarkdown": "# R-CNN, Fast R-CNN & Faster R-CNN\n\n**Learning Goal:** Master the full progression from R-CNN (49s) to Fast R-CNN (2.3s) to Faster R-CNN (0.2s), including RoI Pooling, RPN anchors, and multi-task training.\n\nTwo-stage CNN object detectors (Object Detection Part-III): Sliding Window bottleneck, R-CNN (Selective Search + AlexNet + SVMs + BBox Reg + NMS), Fast R-CNN (Shared Conv5 Feature Map + 7x7 RoI Pooling + Multi-Task Loss), and Faster R-CNN (Region Proposal Network + Anchors + 0.2s real-time detection).",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 1,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:30:59.102Z",
+      "updatedAt": "2026-12-12T17:30:59.102Z"
+    },
+    {
+      "id": "node_1797096660124_onyw",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096659102_ot0u",
+      "nodeType": "unit",
+      "title": "Unit 1: Sliding Window Problem & Region Proposals",
+      "summary": "Why exhaustive sliding-window CNN classification fails and how Selective Search solves it.",
+      "contentMarkdown": "",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 1,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.124Z",
+      "updatedAt": "2026-12-12T17:31:00.124Z"
+    },
+    {
+      "id": "node_1797096660127_llld",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096659102_ot0u",
+      "nodeType": "unit",
+      "title": "Unit 2: R-CNN (Regions with CNN Features, CVPR 2014)",
+      "summary": "Selective Search + warped 224×224 AlexNet features + per-class SVMs + BBox regression + NMS.",
+      "contentMarkdown": "",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 2,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.127Z",
+      "updatedAt": "2026-12-12T17:31:00.127Z"
+    },
+    {
+      "id": "node_1797096660133_1iwe",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096659102_ot0u",
+      "nodeType": "unit",
+      "title": "Unit 3: Fast R-CNN (ICCV 2015)",
+      "summary": "Shared single-pass ConvNet feature map, 7×7 RoI Pooling, and end-to-end Multi-Task Loss.",
+      "contentMarkdown": "",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 3,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.133Z",
+      "updatedAt": "2026-12-12T17:31:00.133Z"
+    },
+    {
+      "id": "node_1797096660143_hf1c",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096659102_ot0u",
+      "nodeType": "unit",
+      "title": "Unit 4: Faster R-CNN (NIPS 2015)",
+      "summary": "In-network Region Proposal Network (RPN) with anchors and 4 joint losses for 0.2s detection.",
+      "contentMarkdown": "",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 4,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.143Z",
+      "updatedAt": "2026-12-12T17:31:00.143Z"
+    },
+    {
+      "id": "node_1797096660147_u4g9",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660124_onyw",
+      "nodeType": "topic",
+      "title": "Detection as Classification & Selective Search",
+      "summary": "Narrowing exhaustive sliding windows down to ~2,000 candidate object regions.",
+      "contentMarkdown": "## Detection as Classification (Sliding Window)\n- **Problem:** Testing every position and scale with a computationally demanding CNN classifier is prohibitively slow.\n- **Solution:** Only evaluate a tiny subset of candidate positions.\n\n## Selective Search\n- Generates approximately **2,000 region proposals** per image.\n- Passed downstream to the CNN feature extractor.",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096659968",
+      "order": 1,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.147Z",
+      "updatedAt": "2026-12-12T17:31:00.150Z"
+    },
+    {
+      "id": "node_1797096660153_oo3c",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660127_llld",
+      "nodeType": "topic",
+      "title": "R-CNN Feature Extractor (AlexNet & Warping)",
+      "summary": "Cropping & warping ~2,000 proposals to 224×224×3 for independent CNN forward passes.",
+      "contentMarkdown": "## R-CNN Feature Extraction\n- Proposed regions are **cropped and warped** into a fixed square required by the CNN (**224×224×3** for **AlexNet**).\n- AlexNet stack: `conv1 (55×55×96)` → `conv2 (27×27×256)` → `conv3-5 (13×13)` → `FCN 4096` → `FCN 4096` feature vector.\n- In training Step 3, extracting `pool5` features for all proposals across PASCAL requires **~200 GB** of disk space.",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096659976",
+      "order": 2,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.153Z",
+      "updatedAt": "2026-12-12T17:31:00.157Z"
+    },
+    {
+      "id": "node_1797096660166_1xz6",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660127_llld",
+      "nodeType": "topic",
+      "title": "R-CNN 5-Step Training, SVMs, BBox Regression & NMS",
+      "summary": "Post-hoc binary SVMs, class-specific linear box regressors, and Non-Maximum Suppression.",
+      "contentMarkdown": "## R-CNN 5-Step Training Pipeline\n1. **Pretrain** AlexNet on ImageNet (1,000 classes, Softmax loss).\n2. **Fine-tune** for detection: replace `4096 × 1000` final FC layer with `4096 × 21` (20 object classes + background).\n3. **Extract & cache** `pool5` features for all warped proposals to disk (~200 GB).\n4. **Train one binary SVM per class** on positive/negative cached features.\n5. **Train linear Bounding Box Regressors** per class to map cached features to ground-truth box offsets.\n\n## Post-Processing & Problems\n- **Non-Maximum Suppression (NMS):** Eliminates duplicate, highly overlapping bounding boxes.\n- **Problems:** Slow test time (**~47s/image** with VGG, **49s** in benchmark), SVMs/regressors are **post-hoc** (CNN weights never update from them), and complex multi-stage training.",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096659993",
+      "order": 3,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.166Z",
+      "updatedAt": "2026-12-12T17:31:00.169Z"
+    },
+    {
+      "id": "node_1797096660171_h9e3",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660133_1iwe",
+      "nodeType": "topic",
+      "title": "Fast R-CNN: Shared ConvNet Pass & RoI Pooling (7×7)",
+      "summary": "Running the whole image through ConvNet once and extracting fixed 7×7 features per RoI.",
+      "contentMarkdown": "## Shared Convolutional Feature Map\n- Instead of running 2,000 separate CNN passes, Fast R-CNN forwards the **entire input image** (e.g. `1000×600`) through the backbone CNN (e.g. VGG) **once** to produce a shared `conv5` feature map (`60×40×512`).\n\n## RoI Pooling Layer\n- Special case of Spatial Pyramid Pooling (**SPP**) with **1 pyramid level**.\n- Projects each variable-size proposal `(h × w)` onto the conv feature map, divides it into an `H × W` grid (**7 × 7** in Fast R-CNN), and applies **max pooling** within each `h/H × w/W` sub-window per channel.\n- Output shape: `N × 7 × 7 × 512`, feeding directly into the 4096-unit FC layers.",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096659998",
+      "order": 4,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.171Z",
+      "updatedAt": "2026-12-12T17:31:00.174Z"
+    },
+    {
+      "id": "node_1797096660176_lxt0",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660133_1iwe",
+      "nodeType": "topic",
+      "title": "Fast R-CNN Multi-Task Head & End-to-End Training",
+      "summary": "Joint Softmax classification + Smooth L1 box regression trained end-to-end (2.3s/image).",
+      "contentMarkdown": "## Sibling Output Branches & Multi-Task Loss\n- Replaces separate SVMs and post-hoc regressors with two sibling FC branches:\n  1. **Linear + Softmax classifier** (`C` units, `[N × C]`)\n  2. **Category-specific Bounding-Box Regressor** (`C × 4` units, `[N × C*4]`)\n- Trained end-to-end with **Multi-Task Loss = Log loss + Smooth L1 loss** (gradients flow back through RoI Pooling into the ConvNet).\n- **Test speed:** Drops from **47–49s** to **2.3s/image**, with CPU Selective Search (~2s) remaining the main bottleneck.",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096660020",
+      "order": 5,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.176Z",
+      "updatedAt": "2026-12-12T17:31:00.179Z"
+    },
+    {
+      "id": "node_1797096660189_xuxn",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660143_hf1c",
+      "nodeType": "topic",
+      "title": "Faster R-CNN: Region Proposal Network (RPN) & Shared Conv Layers",
+      "summary": "Replacing CPU Selective Search (~2s) with a 10ms convolutional RPN sharing backbone features.",
+      "contentMarkdown": "## Region Proposal Network (RPN)\n- **Core idea:** *Make the CNN do proposals!*\n- Replaces traditional CPU Selective Search (~2s) with a fully convolutional RPN, cutting proposal time to **~10 ms/image**.\n- **Shared convolutional backbone** between RPN and Fast R-CNN detector:\n  - **ZFNet:** 5 shareable conv layers (256-d feature vector)\n  - **VGG-16:** 13 shareable conv layers (512-d feature vector)\n- Scans the feature map to generate rectangular proposals scored by **objectness**.",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096660026",
+      "order": 6,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.189Z",
+      "updatedAt": "2026-12-12T17:31:00.193Z"
+    },
+    {
+      "id": "node_1797096660196_c2ta",
+      "bundleId": "bundle_1797096659099_55qd",
+      "userId": "user_001",
+      "parentId": "node_1797096660143_hf1c",
+      "nodeType": "topic",
+      "title": "RPN cls/reg Heads, 4 Joint Losses & Speed Benchmark",
+      "summary": "Binary objectness cls + 4-D reg anchors, 4 joint losses, and 0.2s test-time detection.",
+      "contentMarkdown": "## RPN Heads & 4 Joint Losses\n- **Box-Classification Layer (`cls`):** Binary classifier producing 2 outputs per anchor (object vs. background objectness score).\n- **Box-Regression Layer (`reg`):** Returns a 4-D vector adjusting anchor box coordinates.\n- **Jointly trained with 4 losses:**\n  1. RPN classify object / not object\n  2. RPN regress box coordinates\n  3. Final classification score (object classes)\n  4. Final box coordinates\n\n## R-CNN Family Test-Time Speed (per image)\n- **R-CNN:** `49s`\n- **SPP-Net:** `4.3s`\n- **Fast R-CNN:** `2.3s`\n- **Faster R-CNN:** `0.2s`",
+      "levelExplanations": null,
+      "linkedConceptId": "concept_1797096660034",
+      "order": 7,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:31:00.196Z",
+      "updatedAt": "2026-12-12T17:31:00.199Z"
+    },
+    {
+      "id": "node_1797097999348_bu9k",
+      "bundleId": "bundle_1797097999345_ge40",
+      "userId": "user_001",
+      "parentId": null,
+      "nodeType": "subject",
+      "title": "New",
+      "summary": "Primary subject outline",
+      "contentMarkdown": "# New\n\nAdd units, chapters, topics, or import notes to begin.",
+      "levelExplanations": null,
+      "linkedConceptId": null,
+      "order": 1,
+      "masteryScore": 0,
+      "feynmanScore": null,
+      "misconceptions": [],
+      "tags": [],
+      "createdAt": "2026-12-12T17:53:19.348Z",
+      "updatedAt": "2026-12-12T17:53:19.348Z"
     }
   ],
   "graphEdges": [
@@ -2984,9 +5179,117 @@
       "targetNodeId": "node_cs_topic_dp",
       "relation": "combines_with",
       "label": "DP + binary search optimization"
+    },
+    {
+      "id": "edge_1797096660202_ccrw",
+      "bundleId": "bundle_1797096659099_55qd",
+      "sourceNodeId": "node_1797096660147_u4g9",
+      "targetNodeId": "node_1797096660153_oo3c",
+      "relation": "prerequisite",
+      "label": "feeds ~2k proposals to",
+      "createdAt": "2026-12-12T17:31:00.202Z"
+    },
+    {
+      "id": "edge_1797096660206_ia69",
+      "bundleId": "bundle_1797096659099_55qd",
+      "sourceNodeId": "node_1797096660153_oo3c",
+      "targetNodeId": "node_1797096660166_1xz6",
+      "relation": "causes",
+      "label": "caches features for",
+      "createdAt": "2026-12-12T17:31:00.206Z"
+    },
+    {
+      "id": "edge_1797096660215_2zeb",
+      "bundleId": "bundle_1797096659099_55qd",
+      "sourceNodeId": "node_1797096660166_1xz6",
+      "targetNodeId": "node_1797096660171_h9e3",
+      "relation": "contrasts",
+      "label": "49s bottleneck solved by",
+      "createdAt": "2026-12-12T17:31:00.215Z"
+    },
+    {
+      "id": "edge_1797096660219_1bdt",
+      "bundleId": "bundle_1797096659099_55qd",
+      "sourceNodeId": "node_1797096660171_h9e3",
+      "targetNodeId": "node_1797096660176_lxt0",
+      "relation": "prerequisite",
+      "label": "feeds 7x7 RoIs to",
+      "createdAt": "2026-12-12T17:31:00.219Z"
+    },
+    {
+      "id": "edge_1797096660221_emtx",
+      "bundleId": "bundle_1797096659099_55qd",
+      "sourceNodeId": "node_1797096660176_lxt0",
+      "targetNodeId": "node_1797096660189_xuxn",
+      "relation": "contrasts",
+      "label": "2s CPU Selective Search replaced by",
+      "createdAt": "2026-12-12T17:31:00.221Z"
+    },
+    {
+      "id": "edge_1797096660224_oy02",
+      "bundleId": "bundle_1797096659099_55qd",
+      "sourceNodeId": "node_1797096660189_xuxn",
+      "targetNodeId": "node_1797096660196_c2ta",
+      "relation": "part_of",
+      "label": "predicts cls/reg anchors in",
+      "createdAt": "2026-12-12T17:31:00.224Z"
     }
   ],
   "feynmanSessions": [
+    {
+      "id": "feyn_1797095108349_ma0a",
+      "userId": "user_001",
+      "bundleId": "bundle_1797095108193_kihv",
+      "topicId": "node_1797095108236_423a",
+      "topicTitle": "Entropy & Reversible Processes",
+      "userExplanation": "Entropy measures how spread out thermal energy is because heat flows spontaneously from hot to cold, which increases total disorder in an isolated system.",
+      "provider": "local-heuristic",
+      "clarityScore": 100,
+      "completenessScore": 56,
+      "overallScore": 76,
+      "strengths": [
+        "Captured key ideas: entropy, measure, thermal, energy.",
+        "Used cause-and-effect reasoning rather than pure memorization."
+      ],
+      "missingConcepts": [
+        "Missing \"dispersal\": **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+        "Missing \"unit\": **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+        "Missing \"temperature\": **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+        "Missing \"second\": **Second Law:** Total entropy of an isolated system never decreases during spontaneous processes."
+      ],
+      "jargonFlags": [],
+      "misconceptions": [],
+      "simplifiedFeedback": "Good effort! You nailed 6/10 core ideas. To make this airtight, weave in dispersal, unit, temperature and explain how one step causes the next.",
+      "suggestedNextStep": "Lock in retention with an active-recall flashcard or interleaved quiz.",
+      "createdAt": "2026-12-12T17:05:08.349Z"
+    },
+    {
+      "id": "feyn_1797004441300_618m",
+      "userId": "user_001",
+      "bundleId": "bundle_1797004441077_9atd",
+      "topicId": "node_1797004441148_f7ha",
+      "topicTitle": "Entropy & Reversible Processes",
+      "userExplanation": "Entropy measures how spread out thermal energy is because heat flows spontaneously from hot to cold, which increases total disorder in an isolated system.",
+      "provider": "local-heuristic",
+      "clarityScore": 100,
+      "completenessScore": 56,
+      "overallScore": 76,
+      "strengths": [
+        "Captured key ideas: entropy, measure, thermal, energy.",
+        "Used cause-and-effect reasoning rather than pure memorization."
+      ],
+      "missingConcepts": [
+        "Missing \"dispersal\": **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+        "Missing \"unit\": **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+        "Missing \"temperature\": **Entropy (S):** Measure of thermal energy dispersal per unit temperature (`dS = dQ_rev / T`)..",
+        "Missing \"second\": **Second Law:** Total entropy of an isolated system never decreases during spontaneous processes."
+      ],
+      "jargonFlags": [],
+      "misconceptions": [],
+      "simplifiedFeedback": "Good effort! You nailed 6/10 core ideas. To make this airtight, weave in dispersal, unit, temperature and explain how one step causes the next.",
+      "suggestedNextStep": "Lock in retention with an active-recall flashcard or interleaved quiz.",
+      "createdAt": "2026-12-11T15:54:01.300Z"
+    },
     {
       "id": "feyn_1796945238876_zmdu",
       "userId": "user_001",
@@ -3236,6 +5539,88 @@
         "score": 76
       },
       "createdAt": "2026-12-10T23:27:18.877Z"
+    },
+    {
+      "id": "xp_1797004441219_0yh9",
+      "userId": "user_001",
+      "action": "note_import",
+      "points": 15,
+      "metadata": {
+        "bundleId": "bundle_1797004441077_9atd",
+        "format": "google_keep",
+        "count": 1
+      },
+      "createdAt": "2026-12-11T15:54:01.219Z"
+    },
+    {
+      "id": "xp_1797004441247_x1em",
+      "userId": "user_001",
+      "action": "note_import",
+      "points": 15,
+      "metadata": {
+        "bundleId": "bundle_1797004441077_9atd",
+        "format": "notion_zip",
+        "count": 2
+      },
+      "createdAt": "2026-12-11T15:54:01.247Z"
+    },
+    {
+      "id": "xp_1797004441301_auno",
+      "userId": "user_001",
+      "action": "feynman_pass",
+      "points": 35,
+      "metadata": {
+        "topicId": "node_1797004441148_f7ha",
+        "score": 76
+      },
+      "createdAt": "2026-12-11T15:54:01.301Z"
+    },
+    {
+      "id": "xp_1797095108290_xo8m",
+      "userId": "user_001",
+      "action": "note_import",
+      "points": 15,
+      "metadata": {
+        "bundleId": "bundle_1797095108193_kihv",
+        "format": "google_keep",
+        "count": 1
+      },
+      "createdAt": "2026-12-12T17:05:08.290Z"
+    },
+    {
+      "id": "xp_1797095108311_q3tu",
+      "userId": "user_001",
+      "action": "note_import",
+      "points": 15,
+      "metadata": {
+        "bundleId": "bundle_1797095108193_kihv",
+        "format": "notion_zip",
+        "count": 2
+      },
+      "createdAt": "2026-12-12T17:05:08.311Z"
+    },
+    {
+      "id": "xp_1797095108351_v88u",
+      "userId": "user_001",
+      "action": "feynman_pass",
+      "points": 35,
+      "metadata": {
+        "topicId": "node_1797095108236_423a",
+        "score": 76
+      },
+      "createdAt": "2026-12-12T17:05:08.351Z"
+    },
+    {
+      "id": "xp_1797095826605_4b9c",
+      "userId": "user_001",
+      "action": "note_import",
+      "points": 15,
+      "metadata": {
+        "bundleId": "bundle_1797095587253_9jv8",
+        "format": "pdf",
+        "count": 1
+      },
+      "createdAt": "2026-12-12T17:17:06.605Z"
     }
   ]
 }
