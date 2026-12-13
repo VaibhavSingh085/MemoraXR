@@ -26,10 +26,10 @@ credentials.json
 secring.gpg
 
 # Dynamic user uploads / Generated models (Keep directory with .gitkeep)
-3d_models/uploads/*
-!3d_models/uploads/.gitkeep
-frontend/assets/models/uploads/*
-!frontend/assets/models/uploads/.gitkeep
+# 3d_models/uploads/*
+# !3d_models/uploads/.gitkeep
+# frontend/assets/models/uploads/*
+# !frontend/assets/models/uploads/.gitkeep
 
 # IDE and Editor Files
 .vscode/
